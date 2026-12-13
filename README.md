@@ -354,12 +354,12 @@ Também é possível abrir a pasta no IntelliJ IDEA, Eclipse ou VS Code e execut
 
 ## Autores (ordem alfabética) / Authors (alphabetical order)
 
-| Nome / Name | GitHub |
+|Nome / Name | GitHub |
 |---|---|
 | Enzo Cabral Lopes | [@ezncbr](https://github.com/ezncbr) |
-| Helder Henrique Cerqueira Santos Da Silva | _<@usuario / @user>_ |
+| Helder Henrique Cerqueira Santos Da Silva |[@beyondbaazar] (https://github.com/beyondbaazar)  |
 | Lucas da Luz Vitória | [@lucas-da-luz](https://github.com/lucas-da-luz) |
-| Thiago de Araújo Oliveira | _<@usuario / @user>_ |
+| Thiago de Araújo Oliveira | [@thg8] (https://github.com/thgo8 )|
 
 ---
 
