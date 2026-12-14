@@ -354,12 +354,12 @@ Também é possível abrir a pasta no IntelliJ IDEA, Eclipse ou VS Code e execut
 
 ## Autores (ordem alfabética) / Authors (alphabetical order)
 
-|Nome / Name | GitHub |
-|---|---|
-| Enzo Cabral Lopes | [@ezncbr](https://github.com/ezncbr) |
-| Helder Henrique Cerqueira Santos Da Silva |[@beyondbaazar] (https://github.com/beyondbaazar)  |
-| Lucas da Luz Vitória | [@lucas-da-luz](https://github.com/lucas-da-luz) |
-| Thiago de Araújo Oliveira | [@thg8] (https://github.com/thgo8 )|
+| Nome / Name | GitHub | Contribuição / Contribution |
+|---|---|---|
+| Enzo Cabral Lopes | [@ezncbr](https://github.com/ezncbr) | Modelos `Cliente`, `Conta` e `Transacao` (`model/`) e `.gitignore` / Models `Cliente`, `Conta` and `Transacao` (`model/`) and `.gitignore` |
+| Helder Henrique Cerqueira Santos Da Silva | [@beyondbaazar](https://github.com/beyondbaazar) | Serviços `BancoService` e `AuthService` (`service/`) / Services `BancoService` and `AuthService` (`service/`) |
+| Lucas da Luz Vitória | [@lucas-da-luz](https://github.com/lucas-da-luz) | Validações `Validador` (`util/`), persistência `ArquivoRepository` (`repository/`) e pasta `data/` / Validation `Validador` (`util/`), persistence `ArquivoRepository` (`repository/`) and `data/` folder |
+| Thiago de Araújo Oliveira | [@thgo8](https://github.com/thgo8) | Menus `Menu` (`view/`), classe principal `Main` e README / Menus `Menu` (`view/`), main class `Main` and README |
 
 ---
 
