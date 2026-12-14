@@ -49,6 +49,21 @@ public class Menu {
     private void cadastrarCliente() {
         System.out.println();
         System.out.println("----- CADASTRO DE CLIENTE -----");
+        String nome = Validador.lerTextoOuCancelar(scanner, "Nome ");
+        if (nome == null) {
+            operacaoCancelada();
+            return;
+        }
+        String cpf = Validador.lerTextoOuCancelar(scanner, "CPF com 11 números ");
+        if (cpf == null) {
+            operacaoCancelada();
+            return;
+        }
+        String senha = Validador.lerTextoOuCancelar(scanner, "Senha ");
+        if (senha == null) {
+            operacaoCancelada();
+            return;
+        }
         double saldoInicial = Validador.lerValor(scanner, "Saldo inicial: R$ ");
 
         try {
@@ -63,6 +78,11 @@ public class Menu {
         System.out.println();
         System.out.println("----- LOGIN -----");
         for (int tentativa = 1; tentativa <= MAX_TENTATIVAS_LOGIN; tentativa++) {
+            String usuario = Validador.lerTextoOuCancelar(scanner, "Número da conta ou CPF ");
+            if (usuario == null) {
+                operacaoCancelada();
+                return;
+            }
             String senha = Validador.lerTexto(scanner, "Senha: ");
 
             if (authService.autenticarAdmin(usuario, senha)) {
@@ -108,6 +128,11 @@ public class Menu {
     }
 
     private void depositar(Cliente cliente) {
+        Double valor = Validador.lerValorOuCancelar(scanner, "Valor do depósito ");
+        if (valor == null) {
+            operacaoCancelada();
+            return;
+        }
         try {
             bancoService.depositar(cliente, valor);
             System.out.println("Depósito realizado. Saldo atual: " + moeda(cliente.getConta().getSaldo()));
@@ -117,6 +142,16 @@ public class Menu {
     }
 
     private void transferir(Cliente cliente) {
+        Integer destino = Validador.lerInteiroOuCancelar(scanner, "Número da conta de destino ");
+        if (destino == null) {
+            operacaoCancelada();
+            return;
+        }
+        Double valor = Validador.lerValorOuCancelar(scanner, "Valor da transferência ");
+        if (valor == null) {
+            operacaoCancelada();
+            return;
+        }
         try {
             bancoService.transferir(cliente, destino, valor);
             System.out.println("Transferência realizada. Saldo atual: " + moeda(cliente.getConta().getSaldo()));
@@ -181,6 +216,11 @@ public class Menu {
     }
 
     private void modificarCliente() {
+        Integer numero = Validador.lerInteiroOuCancelar(scanner, "Número da conta do cliente ");
+        if (numero == null) {
+            operacaoCancelada();
+            return;
+        }
         Cliente cliente = bancoService.buscarPorConta(numero);
         if (cliente == null) {
             System.out.println("Erro: conta não encontrada.");
@@ -200,14 +240,32 @@ public class Menu {
             try {
                 switch (opcao) {
                     case 1 -> {
+                        String novoNome = Validador.lerTextoOuCancelar(scanner, "Novo nome ");
+                        if (novoNome == null) {
+                            operacaoCancelada();
+                        } else {
+                            bancoService.alterarNome(cliente, novoNome);
                             System.out.println("Nome alterado com sucesso.");
                         }
+                    }
                     case 2 -> {
+                        String novoCpf = Validador.lerTextoOuCancelar(scanner, "Novo CPF com 11 números ");
+                        if (novoCpf == null) {
+                            operacaoCancelada();
+                        } else {
+                            bancoService.alterarCpf(cliente, novoCpf);
                             System.out.println("CPF alterado com sucesso.");
                         }
+                    }
                     case 3 -> {
+                        String novaSenha = Validador.lerTextoOuCancelar(scanner, "Nova senha ");
+                        if (novaSenha == null) {
+                            operacaoCancelada();
+                        } else {
+                            bancoService.alterarSenha(cliente, novaSenha);
                             System.out.println("Senha alterada com sucesso.");
                         }
+                    }
                     case 0 -> {
                     }
                     default -> System.out.println("Opção inválida.");
@@ -216,6 +274,10 @@ public class Menu {
                 System.out.println("Erro: " + e.getMessage());
             }
         } while (opcao != 0);
+    }
+
+    private void operacaoCancelada() {
+        System.out.println("Operação cancelada.");
     }
 
     private String moeda(double valor) {
