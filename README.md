@@ -36,7 +36,7 @@ Os itens **em negrito** são critérios críticos.
 | **Operações estruturadas em funções e/ou arquivos separados** | Sim | Código dividido em pacotes `model`, `service`, `repository`, `view` e `util`, com um método para cada operação |
 | **Menu iterativo em execução até o usuário encerrar** | Sim | Laço `do-while` nos menus; só termina na opção **0 – Sair** |
 | **Tratamento e validação de possíveis erros** | Sim | `try/catch` para entradas inválidas, validação de CPF, saldo, contas inexistentes e valores negativos (`util/Validador.java`) |
-| **Projeto no GitHub** | Sim | [lucas-da-luz/Projeto_Bank_System](https://github.com/lucas-da-luz/Projeto_Bank_System) |
+| **Projeto no GitHub** | Sim | _<link do repositório>_ |
 | Salvar e ler dados em arquivos (**+1,0 ponto extra**) | Sim | Persistência em `data/clientes.txt` e `data/transacoes.txt` (`repository/ArquivoRepository.java`) |
 
 **EN:**
@@ -47,7 +47,7 @@ Os itens **em negrito** são critérios críticos.
 | **Operations structured in separate functions and/or files** | Yes | Code split into the `model`, `service`, `repository`, `view` and `util` packages, with one method per operation |
 | **Interactive menu that keeps running until the user exits** | Yes | `do-while` loop in the menus; it only ends with option **0 – Exit** |
 | **Error handling and validation** | Yes | `try/catch` for invalid input, validation of CPF, balance, nonexistent accounts and negative values (`util/Validador.java`) |
-| **Project uploaded to GitHub** | Yes | [lucas-da-luz/Projeto_Bank_System](https://github.com/lucas-da-luz/Projeto_Bank_System) |
+| **Project uploaded to GitHub** | Yes | _<repository link>_ |
 | Save and read data from files (**+1.0 extra point**) | Yes | Persistence in `data/clientes.txt` and `data/transacoes.txt` (`repository/ArquivoRepository.java`) |
 
 ### Requisitos do Banco Digital (Resultado 02) / Digital Bank requirements (Result 02)
@@ -79,46 +79,46 @@ Os itens **em negrito** são critérios críticos.
 ## Checklist de tarefas / Task checklist
 
 ### Estrutura geral / General structure
-- [x] Criar o repositório no GitHub e subir o projeto
-- [x] Organizar o código em pacotes e classes separados
-- [x] Criar o menu principal interativo (roda até o usuário escolher sair)
-- [x] Implementar a validação e o tratamento de erros nas entradas
-- [x] Salvar e ler os dados em arquivos (ponto extra)
+- [ ] Criar o repositório no GitHub e subir o projeto
+- [ ] Organizar o código em pacotes e classes separados
+- [ ] Criar o menu principal interativo (roda até o usuário escolher sair)
+- [ ] Implementar a validação e o tratamento de erros nas entradas
+- [ ] Salvar e ler os dados em arquivos (ponto extra)
 
 **EN:**
-- [x] Create the GitHub repository and upload the project
-- [x] Organize the code into separate packages and classes
-- [x] Create the interactive main menu (runs until the user chooses to exit)
-- [x] Implement input validation and error handling
-- [x] Save and read data from files (extra point)
+- [ ] Create the GitHub repository and upload the project
+- [ ] Organize the code into separate packages and classes
+- [ ] Create the interactive main menu (runs until the user chooses to exit)
+- [ ] Implement input validation and error handling
+- [ ] Save and read data from files (extra point)
 
 ### Funcionalidades do Banco Digital / Digital Bank features
-- [x] Cadastrar clientes
-- [x] Listar clientes
-- [x] Realizar login
-- [x] Realizar transferências entre contas
-- [x] Criar o menu de administrador
-- [x] Modificar dados de clientes (administrador)
-- [x] Emitir extrato de contas
+- [ ] Cadastrar clientes
+- [ ] Listar clientes
+- [ ] Realizar login
+- [ ] Realizar transferências entre contas
+- [ ] Criar o menu de administrador
+- [ ] Modificar dados de clientes (administrador)
+- [ ] Emitir extrato de contas
 
 **EN:**
-- [x] Register customers
-- [x] List customers
-- [x] Log in
-- [x] Transfer between accounts
-- [x] Create the administrator menu
-- [x] Modify customer data (administrator)
-- [x] Issue account statements
+- [ ] Register customers
+- [ ] List customers
+- [ ] Log in
+- [ ] Transfer between accounts
+- [ ] Create the administrator menu
+- [ ] Modify customer data (administrator)
+- [ ] Issue account statements
 
 ### Entrega / Delivery
-- [x] Testar todas as funcionalidades e os casos de erro
-- [x] Revisar o README (nomes, link do GitHub, login de teste)
+- [ ] Testar todas as funcionalidades e os casos de erro
+- [ ] Revisar o README (nomes, link do GitHub, login de teste)
 - [ ] Preparar a apresentação de até 15 minutos
 - [ ] Entregar o código-fonte na data combinada
 
 **EN:**
-- [x] Test all features and error cases
-- [x] Review the README (names, GitHub link, test login)
+- [ ] Test all features and error cases
+- [ ] Review the README (names, GitHub link, test login)
 - [ ] Prepare the presentation of up to 15 minutes
 - [ ] Submit the source code on the agreed date
 
@@ -225,7 +225,7 @@ Os itens **em negrito** são critérios críticos.
 ## Estrutura do projeto / Project structure
 
 ```
-Projeto_Bank_System/
+banco-digital/
 ├── src/
 │   └── banco/
 │       ├── Main.java
@@ -247,6 +247,10 @@ Projeto_Bank_System/
 │   └── transacoes.txt
 └── README.md
 ```
+
+Ajuste os nomes acima para ficarem iguais aos arquivos reais do seu projeto.
+
+**EN:** Adjust the names above to match the actual files in your project.
 
 ---
 
@@ -278,8 +282,8 @@ Files are **read on startup** and **updated on every operation** that changes da
 
 **Windows (CMD/PowerShell) e/and macOS (Terminal):**
 ```bash
-git clone https://github.com/lucas-da-luz/Projeto_Bank_System.git
-cd Projeto_Bank_System
+git clone <link-do-repositorio>
+cd banco-digital
 ```
 
 ### 2. Compilar / Compile
@@ -316,8 +320,8 @@ Também é possível abrir a pasta no IntelliJ IDEA, Eclipse ou VS Code e execut
 
 | Perfil / Profile | Usuário / User | Senha / Password |
 |---|---|---|
-| Administrador / Administrator | `admin` | `admin123` |
-| Cliente de teste / Test customer | `1001` ou/or `12345678909` | `1234` |
+| Administrador / Administrator | _<admin>_ | _<senha / password>_ |
+| Cliente de teste / Test customer | _<conta/CPF / account/CPF>_ | _<senha / password>_ |
 
 ---
 
@@ -356,10 +360,9 @@ Também é possível abrir a pasta no IntelliJ IDEA, Eclipse ou VS Code e execut
 
 | Nome / Name | GitHub |
 |---|---|
-| Enzo Cabral Lopes | [@ezncbr](https://github.com/ezncbr) |
-| Helder Henrique Cerqueira Santos Da Silva | _<@usuario / @user>_ |
-| Lucas da Luz Vitória | [@lucas-da-luz](https://github.com/lucas-da-luz) |
-| Thiago de Araújo Oliveira | _<@usuario / @user>_ |
+| _<nome 1 / name 1>_ | _<@usuario / @user>_ |
+| _<nome 2 / name 2>_ | _<@usuario / @user>_ |
+| _<nome 3 / name 3>_ | _<@usuario / @user>_ |
 
 ---
 

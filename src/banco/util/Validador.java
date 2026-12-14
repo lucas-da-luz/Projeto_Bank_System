@@ -45,21 +45,6 @@ public class Validador {
         }
     }
 
-    public static Integer lerInteiroOuCancelar(Scanner scanner, String mensagem) {
-        int valor = lerInteiro(scanner, mensagem + "(0 para cancelar): ");
-        return valor == 0 ? null : valor;
-    }
-
-    public static Double lerValorOuCancelar(Scanner scanner, String mensagem) {
-        double valor = lerValor(scanner, mensagem + "(0 para cancelar): R$ ");
-        return valor == 0 ? null : valor;
-    }
-
-    public static String lerTextoOuCancelar(Scanner scanner, String mensagem) {
-        String texto = lerTexto(scanner, mensagem + "(0 para cancelar): ");
-        return texto.equals("0") ? null : texto;
-    }
-
     public static String normalizarCpf(String cpf) {
         return cpf.replace(".", "").replace("-", "").trim();
     }
